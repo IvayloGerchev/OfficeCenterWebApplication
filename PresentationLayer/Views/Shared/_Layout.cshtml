@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - PresentationLayer</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/PresentationLayer.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <div style="display:flex; height:30%;">
+            <img style="margin-left:5%;" src="~/Images/plovdiv-logo.png" />
+            <input placeholder="Кои продукти търсите?" style="margin-left:5%; margin-top:3%; width:50%; height:15%; border-radius:5px;" type="text" />
+            <h6 style="margin-left:5%; text-align:center; margin-top:3%;">
+                Номер за поръчки: 0700 45 095
+            </h6>
+        </div>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <span class="icon"></span>
+                            <button style="background-color:blue; border-style:none; margin-left:10%; margin-right:8%; height:120%; text-align:start; color:white; width:250%; font-size:100%;">Категории</button>
+                        </li>
+                        <li class="nav-item" style="margin-left:15%;">
+                            <a style="color:red; font-size:150%; height:100%;">Промоции</a>
+                        </li>
+                        <li style="margin-left:35%;">
+   
+                                <select style="background-color:dimgray; color:white;">
+                                    <option>
+                                        Цени с ДДС
+                                    </option>
+                                    <option>
+                                        Цени без ДДС
+                                    </option>
+                                </select>
+                                <img src="~/Images/profile.jpg" style="max-width:6%;" />
+                                <img src="~/Images/cart.jpg" style="max-width:7%;" />
+                        </li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container" style="display:flex;">
+            <div style="width:25%; display:block;">
+                <div style="display:block;">
+                    <label style="color:black;">Информация</label>
+                    <br />
+                    <a>За Нас</a>
+                    <br />
+                    <a>Контакти</a>
+                    <br />
+                    <a>Услуги</a>
+                </div>
+            </div>
+
+            <div style="width:25%;">
+                <div style="display:block;">
+                    <label style="color:black;">Обслужване на клиенти</label>
+                    <br />
+                    <a>Корпоративно обслужване</a>
+                    <br />
+                    <a>Политика за лични данни</a>
+                    <br />
+                    <a>Политика за бисквитки</a>
+                    <br />
+                    <a>Условия за ползване</a>
+                    <br />
+                    <a>Условия за доставка</a>
+                    <br />
+                    <a>Често Задавани Въпроси</a>
+                </div>
+            </div>
+
+            <div style="width:25%;">
+                <div style="display:block;">
+                    <label style="color:black;">За Клиента</label>
+                    <br />
+                    <a>Моят профил</a>
+                    <br />
+                    <a>Моите поръчки</a>
+                    <br />
+                    <a>Любими продукти</a>
+                    <br />
+                    <a>Промоции</a>
+                </div>
+            </div>
+
+            <div style="width:25%;">
+                <label style="color:black;">Свържете се с нас</label>
+            </div>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
